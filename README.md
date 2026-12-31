@@ -8,7 +8,7 @@ Ask “Al fed Bo?” and give the reader 15 facts. One says “Al fed Bo.” Ano
 
 This small Python experiment separates two decisions. Which sentence should I read? Which person performed the action? Run it on a CPU with no packages, downloads or API keys beyond the checkout.
 
-[Project notes on kwip.info](https://kwip.info/work/tiny-reader/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
+[How word order changes a reading task](https://kwip.info/work/tiny-reader/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
 
 ## Reproduce the result
 
